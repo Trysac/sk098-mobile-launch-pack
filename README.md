@@ -8,6 +8,14 @@ Lite contents: `skill/mobile-launch-pack/` (SKILL.md and the detection script), 
 
 Copy `skill/mobile-launch-pack/` into your agent's skills folder. The skill expects the review skills (android-compose-review, swiftui-ios-review, flutter-app-review) and mobile-store-release-gate to be installed next to it. Missing ones are reported and skipped.
 
+This skill is only a router: it decides which reviews apply and in what order, and holds none of their rules.
+Install the skills it calls, each from its own repository:
+
+- [android-compose-review](https://github.com/Trysac/sk068-android-compose-review)
+- [swiftui-ios-review](https://github.com/Trysac/sk069-swiftui-ios-review)
+- [flutter-app-review](https://github.com/Trysac/sk071-flutter-app-review)
+- [mobile-store-release-gate](https://github.com/Trysac/sk070-mobile-store-release-gate)
+
 ## Usage
 
     sh skill/mobile-launch-pack/scripts/detect.sh <project-dir>
